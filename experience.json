@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Software Engineer",
+    "company": "I-infotech Business Solution",
+    "duration": "August 2022 – Current",
+    "location": "Mirpur DOHS, Dhaka",
+    "responsibilities": [
+      "IBS ERP Maintain and correction.",
+      "Requirement analysis and database design on model.",
+      "Designing software solutions, writing code, and implementing them according to specifications.",
+      "Integration tests, and performing debugging to ensure the software is reliable and meets requirements.",
+      "Updating and maintaining software applications to ensure they remain operational, secure, and efficient over time.",
+      "Writing technical documentation, including specifications, user manuals, and architecture diagrams.",
+      "Working closely with other team members such as designers, product managers, and other developers to deliver quality software.",
+      "Analyzing and solving technical problems that arise during development or in production environments.",
+      "Staying updated with the latest technologies, tools, and best practices in software development.",
+      "Deploying applications and ensuring they run smoothly in production environments.",
+      "Participating in and conducting code reviews to maintain code quality and ensure adherence to coding standards."
+    ]
+  },
+  {
+    "title": "Software Developer",
+    "company": "Legend IT Solution",
+    "duration": "August 2021 – July 2022",
+    "location": "Central Road, Rangpur",
+    "responsibilities": [
+      "Worked with client from Production house, Corporate Office.",
+      "ERP Software Development using PHP, Laravel, MySQL Server.",
+      "Contact with Client, gather information and Implement on Project.",
+      "Developed and maintained the application for production business, corporate office etc.",
+      "Database design, development and management using MySQL Server.",
+      "Good working experience with handling JSON (JavaScript Object Notation) data."
+    ]
+  },
+  {
+    "title": "Jr. Programmer",
+    "company": "Link-Up Technology Limited",
+    "duration": "August 2020 – July 2021",
+    "location": "Mirpur, Dhaka",
+    "responsibilities": [
+      "E-commerce project development.",
+      "Corporate website design and development.",
+      "School management system development.",
+      "POS software development."
+    ]
+  }
+]
